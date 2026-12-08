@@ -147,6 +147,19 @@ const questions = [
     answer: "A",
     explanation: "Classic performance equation: Instruction count × CPI × clock cycle time."
   },
+    {
+    id: 12,
+    session: 1,
+    question: "A program has Ic = 4 × 10⁹ instructions. Machine A runs at 2.5 GHz with CPI = 1.6. What is the CPU time on Machine A?",
+    options: {
+      A: "1.28 s",
+      B: "2.56 s",
+      C: "3.20 s",
+      D: "6.40 s"
+    },
+    answer: "B",
+    explanation: "CPU Time = (Ic × CPI) / f = (4e9 × 1.6) / 2.5e9 = 6.4e9 / 2.5e9 = 2.56 s."
+  },
   {
     id: 13,
     session: 1,
@@ -212,6 +225,19 @@ const questions = [
     answer: "A",
     explanation: "Different ISAs do different amounts of work per instruction, so raw MIPS is not comparable."
   },
+    {
+    id: 22,
+    session: 1,
+    question: "Instruction mix: ALU 45% (CPI 1), Loads 25% (CPI 2), Stores 10% (CPI 2), Branches 20% (CPI 3). Average CPI is:",
+    options: {
+      A: "1.55",
+      B: "1.75",
+      C: "2.00",
+      D: "2.25"
+    },
+    answer: "B",
+    explanation: "CPI = 0.45×1 + 0.25×2 + 0.10×2 + 0.20×3 = 0.45 + 0.50 + 0.20 + 0.60 = 1.75."
+  },
   {
     id: 19,
     session: 1,
@@ -238,32 +264,8 @@ const questions = [
     answer: "A",
     explanation: "CPU speed improved far faster than DRAM latency, creating the memory wall."
   },
-  // {
-  //   id: 21,
-  //   session: 1,
-  //   question: "A program has Ic = 4 × 10⁹ instructions. Machine A runs at 2.5 GHz with CPI = 1.6. What is the CPU time on Machine A?",
-  //   options: {
-  //     A: "1.28 s",
-  //     B: "2.56 s",
-  //     C: "3.20 s",
-  //     D: "6.40 s"
-  //   },
-  //   answer: "B",
-  //   explanation: "CPU Time = (Ic × CPI) / f = (4e9 × 1.6) / 2.5e9 = 6.4e9 / 2.5e9 = 2.56 s."
-  // },
-  // {
-  //   id: 22,
-  //   session: 1,
-  //   question: "Instruction mix: ALU 45% (CPI 1), Loads 25% (CPI 2), Stores 10% (CPI 2), Branches 20% (CPI 3). Average CPI is:",
-  //   options: {
-  //     A: "1.55",
-  //     B: "1.75",
-  //     C: "2.00",
-  //     D: "2.25"
-  //   },
-  //   answer: "B",
-  //   explanation: "CPI = 0.45×1 + 0.25×2 + 0.10×2 + 0.20×3 = 0.45 + 0.50 + 0.20 + 0.60 = 1.75."
-  // },
+
+
 
   // ===== WEEK 2 =====
   {
