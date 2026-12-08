@@ -226,7 +226,7 @@ const questions = [
     explanation: "Different ISAs do different amounts of work per instruction, so raw MIPS is not comparable."
   },
     {
-    id: 22,
+    id: 18,
     session: 1,
     question: "Instruction mix: ALU 45% (CPI 1), Loads 25% (CPI 2), Stores 10% (CPI 2), Branches 20% (CPI 3). Average CPI is:",
     options: {
@@ -567,19 +567,19 @@ const questions = [
     answer: "A",
     explanation: "Group by 4: 1101 1110 0001 → D E 1."
   },
-    {
-    id: 24,
-    session: 3,
-    question: "Range of an 8-bit two’s-complement number is:",
-    options: {
-      A: "–128 to +127",
-      B: "–127 to +128",
-      C: "0 to 255",
-      D: "–255 to +255"
-    },
-    answer: "A",
-    explanation: "Two’s complement range is –2ⁿ⁻¹ to 2ⁿ⁻¹ – 1. For n=8: –128 to +127."
-  },
+  //   {
+  //   id: 24,
+  //   session: 3,
+  //   question: "Range of an 8-bit two’s-complement number is:",
+  //   options: {
+  //     A: "–128 to +127",
+  //     B: "–127 to +128",
+  //     C: "0 to 255",
+  //     D: "–255 to +255"
+  //   },
+  //   answer: "A",
+  //   explanation: "Two’s complement range is –2ⁿ⁻¹ to 2ⁿ⁻¹ – 1. For n=8: –128 to +127."
+  // },
   {
     id: 44,
     session: 3,
