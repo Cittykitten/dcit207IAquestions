@@ -1,1 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DCIT 207 – Interim Assessment Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-left">
+        <h1>DCIT 207 IA Quiz</h1>
+        <p class="subtitle">Computer Organization & Architecture</p>
+      </div>
+      <div class="header-right">
+        <button id="darkModeToggle" class="icon-btn" title="Toggle dark mode">🌙</button>
+      </div>
+    </header>
 
+    <!-- Session Selector -->
+    <div class="session-bar" id="sessionBar">
+      <label for="sessionSelect">Session:</label>
+      <select id="sessionSelect">
+        <option value="all">All 200 Questions</option>
+        <option value="1">Session 1 (Q1–20)</option>
+        <option value="2">Session 2 (Q21–40)</option>
+        <option value="3">Session 3 (Q41–60)</option>
+        <option value="4">Session 4 (Q61–80)</option>
+        <option value="5">Session 5 (Q81–100)</option>
+        <option value="6">Session 6 (Q101–120)</option>
+        <option value="7">Session 7 (Q121–140)</option>
+        <option value="8">Session 8 (Q141–160)</option>
+        <option value="9">Session 9 (Q161–180)</option>
+        <option value="10">Session 10 (Q181–200)</option>
+      </select>
+      <button id="startBtn" class="btn primary">Start Quiz</button>
+      <button id="shuffleBtn" class="btn secondary">Shuffle</button>
+    </div>
+
+    <!-- Quiz Card -->
+    <main class="quiz-card" id="quizCard" hidden>
+      <div class="progress-header">
+        <div class="progress-info">
+          <span id="sessionTitle">Session 1</span>
+          <span id="questionCounter">Question 1 of 20</span>
+        </div>
+        <div class="progress-bar-container">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+      </div>
+
+      <div class="timer" id="timer">Time remaining: <span id="timeLeft">60</span>s</div>
+
+      <div class="question-area">
+        <h2 id="questionText" class="question-text"></h2>
+        <div class="options" id="optionsContainer"></div>
+        <div class="feedback" id="feedback" hidden></div>
+      </div>
+
+      <div class="actions">
+        <button id="nextBtn" class="btn primary" disabled>Next Question</button>
+      </div>
+    </main>
+
+    <!-- Summary Screen -->
+    <section class="summary-card" id="summaryCard" hidden>
+      <h2>Session Complete</h2>
+      <div class="score-circle">
+        <span id="scorePercent">0%</span>
+      </div>
+      <p id="scoreText"></p>
+      <div class="stats" id="stats"></div>
+      <div class="missed-list" id="missedList"></div>
+      <div class="summary-actions">
+        <button id="restartBtn" class="btn primary">Restart Session</button>
+        <button id="backToSessionsBtn" class="btn secondary">Choose Another Session</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
