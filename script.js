@@ -528,45 +528,19 @@ const questions = [
     answer: "B",
     explanation: "This is the classic definition used throughout the course."
   },
-  // {
-  //   id: 23,
-  //   session: 3,
-  //   question: "Convert 41₁₀ to binary:",
-  //   options: {
-  //     A: "101001₂",
-  //     B: "101010₂",
-  //     C: "110001₂",
-  //     D: "100101₂"
-  //   },
-  //   answer: "A",
-  //   explanation: "41 ÷ 2 repeatedly: remainders 1,0,0,1,0,1 → read bottom-to-top → 101001₂."
-  // },
-  // {
-  //   id: 24,
-  //   session: 3,
-  //   question: "Range of an 8-bit two’s-complement number is:",
-  //   options: {
-  //     A: "–128 to +127",
-  //     B: "–127 to +128",
-  //     C: "0 to 255",
-  //     D: "–255 to +255"
-  //   },
-  //   answer: "A",
-  //   explanation: "Two’s complement range is –2ⁿ⁻¹ to 2ⁿ⁻¹ – 1. For n=8: –128 to +127."
-  // },
-  // {
-  //   id: 25,
-  //   session: 3,
-  //   question: "IEEE 754 single-precision format has:",
-  //   options: {
-  //     A: "1 sign + 8 exponent + 23 fraction",
-  //     B: "1 sign + 11 exponent + 52 fraction",
-  //     C: "1 sign + 7 exponent + 24 fraction",
-  //     D: "1 sign + 10 exponent + 21 fraction"
-  //   },
-  //   answer: "A",
-  //   explanation: "Single precision is 32 bits: 1 + 8 + 23. Double is 1 + 11 + 52."
-  // },
+  {
+    id: 41,
+    session: 3,
+    question: "Convert 41₁₀ to binary:",
+    options: {
+      A: "101001₂",
+      B: "101010₂",
+      C: "110001₂",
+      D: "100101₂"
+    },
+    answer: "A",
+    explanation: "41 ÷ 2 repeatedly: remainders 1,0,0,1,0,1 → read bottom-to-top → 101001₂."
+  },
   {
     id: 42,
     session: 3,
@@ -592,6 +566,19 @@ const questions = [
     },
     answer: "A",
     explanation: "Group by 4: 1101 1110 0001 → D E 1."
+  },
+    {
+    id: 24,
+    session: 3,
+    question: "Range of an 8-bit two’s-complement number is:",
+    options: {
+      A: "–128 to +127",
+      B: "–127 to +128",
+      C: "0 to 255",
+      D: "–255 to +255"
+    },
+    answer: "A",
+    explanation: "Two’s complement range is –2ⁿ⁻¹ to 2ⁿ⁻¹ – 1. For n=8: –128 to +127."
   },
   {
     id: 44,
@@ -722,6 +709,19 @@ const questions = [
     },
     answer: "B",
     explanation: "After n cycles the 2n-bit product occupies A (high) and Q (low)."
+  },
+    {
+    id: 25,
+    session: 3,
+    question: "IEEE 754 single-precision format has:",
+    options: {
+      A: "1 sign + 8 exponent + 23 fraction",
+      B: "1 sign + 11 exponent + 52 fraction",
+      C: "1 sign + 7 exponent + 24 fraction",
+      D: "1 sign + 10 exponent + 21 fraction"
+    },
+    answer: "A",
+    explanation: "Single precision is 32 bits: 1 + 8 + 23. Double is 1 + 11 + 52."
   },
   {
     id: 56,
@@ -1065,19 +1065,6 @@ const questions = [
     answer: "A",
     explanation: "NOT(A AND B) = (NOT A) OR (NOT B)."
   },
-  // {
-  //   id: 84,
-  //   session: 5,
-  //   question: "A half-adder produces:",
-  //   options: {
-  //     A: "Sum = A ⊕ B, Carry = A · B",
-  //     B: "Sum = A + B, Carry = A ⊕ B",
-  //     C: "Sum = A · B, Carry = A ⊕ B",
-  //     D: "Sum = A̅, Carry = B̅"
-  //   },
-  //   answer: "A",
-  //   explanation: "The sum bit is the XOR of the two inputs; the carry is their AND."
-  // },
   {
     id: 82,
     session: 5,
@@ -1103,6 +1090,19 @@ const questions = [
     },
     answer: "A",
     explanation: "NOT, AND and OR can all be built from NAND gates alone."
+  },
+    {
+    id: 84,
+    session: 5,
+    question: "A half-adder produces:",
+    options: {
+      A: "Sum = A ⊕ B, Carry = A · B",
+      B: "Sum = A + B, Carry = A ⊕ B",
+      C: "Sum = A · B, Carry = A ⊕ B",
+      D: "Sum = A̅, Carry = B̅"
+    },
+    answer: "A",
+    explanation: "The sum bit is the XOR of the two inputs; the carry is their AND."
   },
   {
     id: 85,
