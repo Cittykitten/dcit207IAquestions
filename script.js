@@ -2608,7 +2608,7 @@ const questions = [
     },
     answer: "A",
     explanation: "Only one operand can be named; the accumulator is the other."
-  }
+  },
   {
     id: 200,
     session: 10,
